@@ -1177,6 +1177,8 @@ All the data (past and coming) are available publicly in JSON:
 * 24-25: [PyData PyCon Yerevan 2026](https://pycon.am) - Yerevan (Armenia)
 * 24-25: [API Conf Lagos 2026](https://apiconf.net/) - Lagos (Nigeria) <a href="https://sessionize.com/api-conf-lagos-2026"><img alt="CFP API Conf Lagos 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-March-2026&color=red"></a>
 * 25: [KCD & OpenInfra Days Vietnam 2026](https://2026.vietopeninfra.org) - Hanoi (Vietnam) <a href="https://sessionize.com/kcd-and-oid-vietnam-2026/"><img alt="CFP KCD & OpenInfra Days Vietnam 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-May-2026&color=green"></a>
+* 25-26: [PyOhio 2026](https://www.pyohio.org/2026) - Cleveland State University, Cleveland, OH (USA) <img alt="CFP PyOhio2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2020-APRIL-2026&color=green"></a>
+
 * 26: [Google Cloud Next Extended Da Nang 2025](https://gdg.community.dev/e/m8jfvc) - Da Nang (Vietnam)
 * 27-31: [Visual Studio Live! @ Microsoft HQ 2026](https://vslive.com/events/microsofthq-2026/home.aspx) - Redmond, WA (USA) <a href="https://sessionize.com/vslive_Microsoft26"><img alt="CFP Visual Studio Live! @ Microsoft HQ 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2001-December-2025&color=red"></a>
 * 28: [ArgoCon Japan](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/co-located-events/argocon/) - Yokohama (Japan) <a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/co-located-events/argocon/#call-for-proposals"><img alt="CFP ArgoCon Japan" src="https://img.shields.io/static/v1?label=CFP&message=until%2012-April-2026&color=red"></a>
